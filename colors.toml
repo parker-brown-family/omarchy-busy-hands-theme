@@ -1,0 +1,37 @@
+# Busy Hands: grey dust, worn metal, and one face made of light.
+# The desktop is the dust and the metal. The four strong colours are the four faces: violet, yellow, blue and teal.
+# Contrast on the background is in brackets.
+mode = "dark"
+
+accent             = "#C98CFF"   # the woman asleep while the robot plants
+selection          = "#3A322B"
+muted              = "#7D6F62"
+
+background         = "#171412"   # dust at night
+dark_background    = "#110F0D"
+darker_background  = "#0B0908"
+lighter_background = "#24201C"
+
+foreground         = "#DDD5C8"   # the milk round's enamel
+dark_foreground    = "#A3978A"
+light_foreground   = "#EAE3D8"
+bright_foreground  = "#FBF6EC"
+
+red                = "#D97A5E"   # rust
+orange             = "#D9935C"
+yellow             = "#E9C23C"   # the woman in the sun while the robot sweeps
+green              = "#8DB07C"   # seedlings
+cyan               = "#52CDB6"   # the singer in the scarecrow
+blue               = "#82B4E8"   # the mother and baby on the milk round
+magenta            = "#C98CFF"
+brown              = "#8A6448"
+
+bright_red         = "#EE9A80"
+bright_yellow      = "#F6DA78"
+bright_green       = "#AFCF9E"
+bright_cyan        = "#86E6D3"
+bright_blue        = "#AFD2F6"
+bright_magenta     = "#DFB8FF"
+
+hyprland_active_border   = "#C98CFF #52CDB6 45deg"
+hyprland_inactive_border = "rgba(3A322Baa)"
