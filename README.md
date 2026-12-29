@@ -2,7 +2,7 @@
 
 An Omarchy theme. A stout old robot gets on with a small job, planting, sweeping, delivering the milk, while the person it carries is somewhere else: a face made only of light behind its glass.
 
-![A rusted green robot kneels in dry ground and plants seedlings, a sleeping woman's face glowing violet in its helmet](preview.png)
+![A rusted green robot kneels in dry ground with a sleeping face glowing violet in its helmet, with a code file, a file list and a system monitor in dark brown and violet](preview.png)
 
 ## Install
 
