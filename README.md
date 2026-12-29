@@ -2,7 +2,7 @@
 
 An Omarchy theme. A stout old robot gets on with a small job, planting, sweeping, delivering the milk, while the person it carries is somewhere else: a face made only of light behind its glass.
 
-![A scarecrow in a dark helmet with a singing face lit teal behind the glass, a crow on each arm, with the palette card and a small system monitor in dark brown and violet](preview.png)
+![A scarecrow in a dark helmet with a singing face lit teal behind the glass, a crow on each arm, with a small Terminal Delight window, the palette card and a system monitor in dark brown and violet](preview.png)
 
 ## Install
 
