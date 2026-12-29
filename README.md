@@ -4,6 +4,10 @@ An Omarchy theme. A stout old robot gets on with a small job, planting, sweeping
 
 ![A scarecrow in a dark helmet with a singing face lit teal behind the glass, a crow on each arm, with a small Terminal Delight window, the palette card and a system monitor in dark brown and violet](preview.png)
 
+![Two crows land on the scarecrow's arms and its face lights up](https://raw.githubusercontent.com/parker-brown-family/omarchy-busy-hands-theme/ec7e59a5ed89f5bf90a2aba70e20890db7f569e6/film-1.webp)
+
+The scarecrow opens with this film: two crows land, then the face lights up.
+
 ## Install
 
 ```
