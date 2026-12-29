@@ -2,7 +2,7 @@
 
 An Omarchy theme. A stout old robot gets on with a small job, planting, sweeping, delivering the milk, while the person it carries is somewhere else: a face made only of light behind its glass.
 
-![A rusted green robot kneels in dry ground with a sleeping face glowing violet in its helmet, with a code file, a file list and a system monitor in dark brown and violet](preview.png)
+![A scarecrow in a dark helmet with a singing face lit teal behind the glass, a crow on each arm, with the palette card and a small system monitor in dark brown and violet](preview.png)
 
 ## Install
 
@@ -33,7 +33,7 @@ Text on the background is 12.6:1. Every colour in the terminal set is 6:1 or bet
 
 ## Backgrounds
 
-Four pictures at 2048 by 1152: planting seedlings, sweeping the dust, the milk round and the scarecrow. They were painted on a laptop with Z-Image-Turbo, an open image model. In the first three the robot was painted with empty glass and its face of light was added by hand afterwards.
+Four pictures at 2048 by 1152: the scarecrow, planting seedlings, sweeping the dust and the milk round. The scarecrow comes first and opens with a short film: two crows land on its arms, then its face lights up. They were painted on a laptop with Z-Image-Turbo, an open image model. In the other three the robot was painted with empty glass and its face of light was added by hand afterwards.
 
 ## Licence
 
